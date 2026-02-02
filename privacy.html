@@ -4,287 +4,141 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy – Gymvy</title>
-    <style>
-        :root {
-            --text: #0F172A;
-            --secondary-text: #64748B;
-            --background: #F1F5F9;
-            --primary: #6366F1;
-            --primary-light: #818CF8;
-            --card-background: #FFFFFF;
-            --border: #CBD5E1;
-            --border-light: #E2E8F0;
-            --placeholder: #94A3B8;
-        }
-
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --text: #F8FAFC;
-                --secondary-text: #B4C0CE;
-                --background: #0A0A0F;
-                --primary: #818CF8;
-                --primary-light: #A5B4FC;
-                --card-background: #12121A;
-                --border: #2D2D3A;
-                --border-light: #1E1E2A;
-                --placeholder: #64748B;
-            }
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--background);
-            color: var(--text);
-            line-height: 1.6;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .container {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 0 24px;
-            width: 100%;
-        }
-
-        header {
-            padding: 48px 0 32px;
-        }
-
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--text);
-            text-decoration: none;
-        }
-
-        .logo img {
-            width: 40px;
-            height: 40px;
-            border-radius: 10px;
-        }
-
-        main {
-            flex: 1;
-        }
-
-        .page-header {
-            padding: 48px 0 40px;
-            border-bottom: 1px solid var(--border-light);
-        }
-
-        .page-header h1 {
-            font-size: 2rem;
-            font-weight: 700;
-            color: var(--text);
-            margin-bottom: 8px;
-            letter-spacing: -0.02em;
-        }
-
-        .effective-date {
-            color: var(--secondary-text);
-            font-size: 0.95rem;
-        }
-
-        section {
-            padding: 32px 0;
-            border-bottom: 1px solid var(--border-light);
-        }
-
-        section:last-of-type {
-            border-bottom: none;
-        }
-
-        h2 {
-            font-size: 1.125rem;
-            font-weight: 600;
-            color: var(--text);
-            margin-bottom: 16px;
-        }
-
-        p {
-            color: var(--secondary-text);
-            margin-bottom: 12px;
-        }
-
-        p:last-child {
-            margin-bottom: 0;
-        }
-
-        ul {
-            list-style: none;
-            margin-top: 12px;
-        }
-
-        li {
-            padding: 8px 0;
-            color: var(--secondary-text);
-            padding-left: 24px;
-            position: relative;
-        }
-
-        li::before {
-            content: "–";
-            position: absolute;
-            left: 0;
-            color: var(--placeholder);
-        }
-
-        a {
-            color: var(--primary);
-            text-decoration: none;
-        }
-
-        a:hover {
-            color: var(--primary-light);
-            text-decoration: underline;
-        }
-
-        .back-link {
-            display: inline-block;
-            margin-top: 32px;
-            font-size: 0.95rem;
-        }
-
-        footer {
-            padding: 48px 0;
-            border-top: 1px solid var(--border-light);
-            margin-top: 24px;
-        }
-
-        footer p {
-            color: var(--placeholder);
-            font-size: 0.875rem;
-        }
-
-        footer p + p {
-            margin-top: 4px;
-        }
-
-        @media (max-width: 640px) {
-            header {
-                padding: 32px 0 24px;
-            }
-
-            .page-header {
-                padding: 32px 0;
-            }
-
-            .page-header h1 {
-                font-size: 1.75rem;
-            }
-
-            section {
-                padding: 28px 0;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
+    <header class="header">
         <div class="container">
-            <a href="/" class="logo">
-                <img src="logo-transparent.png" alt="Gymvy logo">
-                Gymvy
-            </a>
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <img src="logo-transparent.png" alt="Gymvy" class="logo__icon">
+                    <span class="logo__text">GYMVY</span>
+                </a>
+                <nav class="nav">
+                    <a href="index.html#features" class="nav__link">Features</a>
+                    <a href="index.html#support" class="nav__link">Support</a>
+                    <a href="privacy.html" class="nav__link">Privacy</a>
+                </nav>
+            </div>
         </div>
     </header>
 
-    <main>
-        <div class="container">
-            <div class="page-header">
-                <h1>Privacy Policy</h1>
-                <p class="effective-date">Effective Date: February 1, 2026</p>
+    <main class="page">
+        <div class="container container--narrow">
+            <div class="page__header">
+                <a href="index.html" class="page__back">Back to Home</a>
+                <h1 class="page__title">PRIVACY POLICY</h1>
+                <p class="page__meta">Effective Date: February 1, 2026</p>
             </div>
 
-            <section>
-                <h2>Introduction</h2>
-                <p>Gymvy operates a mobile application designed to help users track their fitness progress. We respect your privacy and are committed to protecting the personal information you share with us.</p>
-            </section>
+            <div class="page__content">
+                <section class="policy-section">
+                    <h2>Introduction</h2>
+                    <p>Gymvy operates a mobile application designed to help users track their fitness progress. We respect your privacy and are committed to protecting the personal information you share with us.</p>
+                </section>
 
-            <section>
-                <h2>Information We Collect</h2>
-                <p>We collect the following information to provide our services:</p>
-                <ul>
-                    <li>Email address</li>
-                    <li>Username</li>
-                    <li>Workout data, including exercises, sets, reps, weight, workout history, and streaks</li>
-                    <li>Push notification token, if notifications are enabled</li>
-                </ul>
-            </section>
+                <section class="policy-section">
+                    <h2>Information We Collect</h2>
+                    <p>We collect the following information to provide our services:</p>
+                    <ul>
+                        <li>Email address</li>
+                        <li>Username</li>
+                        <li>Workout data, including exercises, sets, reps, weight, workout history, and streaks</li>
+                        <li>Push notification token, if notifications are enabled</li>
+                    </ul>
+                </section>
 
-            <section>
-                <h2>Information We Do Not Collect</h2>
-                <p>We are committed to minimal data collection:</p>
-                <ul>
-                    <li>No third-party analytics</li>
-                    <li>No advertising trackers</li>
-                    <li>No location tracking</li>
-                    <li>We do not sell user data</li>
-                </ul>
-            </section>
+                <section class="policy-section">
+                    <h2>Information We Do Not Collect</h2>
+                    <p>We are committed to minimal data collection:</p>
+                    <ul>
+                        <li>No third-party analytics</li>
+                        <li>No advertising trackers</li>
+                        <li>No location tracking</li>
+                        <li>We do not sell user data</li>
+                    </ul>
+                </section>
 
-            <section>
-                <h2>How We Use Information</h2>
-                <p>We use the information we collect to:</p>
-                <ul>
-                    <li>Provide core app functionality</li>
-                    <li>Authenticate users through Supabase</li>
-                    <li>Store and sync your workout data</li>
-                    <li>Send optional push notifications</li>
-                    <li>Improve app reliability and performance</li>
-                </ul>
-            </section>
+                <section class="policy-section">
+                    <h2>How We Use Information</h2>
+                    <p>We use the information we collect to:</p>
+                    <ul>
+                        <li>Provide core app functionality</li>
+                        <li>Authenticate users through Supabase</li>
+                        <li>Store and sync your workout data</li>
+                        <li>Send optional push notifications</li>
+                        <li>Improve app reliability and performance</li>
+                    </ul>
+                </section>
 
-            <section>
-                <h2>Data Storage</h2>
-                <p>Your data is stored using trusted third-party services. We use Supabase for authentication and database storage, and Railway for backend hosting. We implement reasonable security measures to protect your information.</p>
-            </section>
+                <section class="policy-section">
+                    <h2>Data Storage</h2>
+                    <p>Your data is stored using trusted third-party services. We use Supabase for authentication and database storage, and Railway for backend hosting. We implement reasonable security measures to protect your information.</p>
+                </section>
 
-            <section>
-                <h2>Data Retention</h2>
-                <p>Your data is retained for as long as your account remains active. If you wish to delete your account and all associated data, you may request deletion by contacting us via email.</p>
-            </section>
+                <section class="policy-section">
+                    <h2>Data Retention</h2>
+                    <p>Your data is retained for as long as your account remains active. If you wish to delete your account and all associated data, you may request deletion by contacting us via email.</p>
+                </section>
 
-            <section>
-                <h2>Children's Privacy</h2>
-                <p>Gymvy is not intended for use by children under the age of 13. We do not knowingly collect personal information from children under 13.</p>
-            </section>
+                <section class="policy-section">
+                    <h2>Children's Privacy</h2>
+                    <p>Gymvy is not intended for use by children under the age of 13. We do not knowingly collect personal information from children under 13.</p>
+                </section>
 
-            <section>
-                <h2>User Rights</h2>
-                <p>You have the right to:</p>
-                <ul>
-                    <li>Access your personal data</li>
-                    <li>Request correction of inaccurate data</li>
-                    <li>Request deletion of your data and account</li>
-                </ul>
-            </section>
+                <section class="policy-section">
+                    <h2>User Rights</h2>
+                    <p>You have the right to:</p>
+                    <ul>
+                        <li>Access your personal data</li>
+                        <li>Request correction of inaccurate data</li>
+                        <li>Request deletion of your data and account</li>
+                    </ul>
+                </section>
 
-            <section>
-                <h2>Contact</h2>
-                <p>If you have questions about this Privacy Policy or wish to exercise your rights, please contact us at:</p>
-                <p><a href="mailto:support@gymvyapp.com">support@gymvyapp.com</a></p>
-            </section>
-
-            <a href="/" class="back-link">&larr; Back to Home</a>
+                <section class="policy-section">
+                    <h2>Contact</h2>
+                    <p>If you have questions about this Privacy Policy or wish to exercise your rights, please contact us at:</p>
+                    <p><a href="mailto:ryanasar05@gmail.com">ryanasar05@gmail.com</a></p>
+                </section>
+            </div>
         </div>
     </main>
 
-    <footer>
+    <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 Gymvy</p>
-            <p>United States</p>
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo">
+                        <img src="logo-transparent.png" alt="Gymvy" class="footer__logo-icon">
+                        <span class="footer__logo-text">GYMVY</span>
+                    </a>
+                    <p class="footer__tagline">
+                        Social fitness tracking built for consistency.
+                    </p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="index.html#features">Features</a></li>
+                            <li><a href="index.html#support">Support</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="privacy.html">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copy">&copy; 2026 Ryan Asar. United States.</p>
+                <div class="footer__legal">
+                    <a href="privacy.html">Privacy</a>
+                </div>
+            </div>
         </div>
     </footer>
 </body>
